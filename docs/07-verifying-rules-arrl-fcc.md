@@ -16,10 +16,12 @@ A useful sentence to keep in your head: **"That may be true where they live, on 
 
 ## Where to find the primary sources
 
-- The FCC's Amateur Radio Service pages explain licensing and link to the rules and the Universal Licensing System.
-- The eCFR hosts the current text of 47 CFR Part 97, including every subpart and section.
-- The ARRL publishes the national band plan and license-privilege charts, plus study and operating resources.
+- The [FCC Amateur Radio Service](https://www.fcc.gov/wireless/bureau-divisions/mobility-division/amateur-radio-service) pages explain licensing and link to the rules and the Universal Licensing System.
+- The [eCFR](https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97) hosts the current text of 47 CFR Part 97, including every subpart and section.
+- The [ARRL band plan](http://www.arrl.org/band-plan) and the ARRL license-privilege charts are the standard operating references.
 - Your local repeater coordinator publishes frequency assignments and regional notes.
+
+If a link moves, search the agency or organization site directly. The organization and the document name matter more than the exact URL.
 
 Bookmark these once. When a question comes up, go to the source instead of searching for a forum thread.
 
@@ -59,6 +61,32 @@ Beginners often treat all three as law. They are not the same.
 | Etiquette | Move off the calling frequency once you make contact | Social friction, not a legal problem |
 
 Knowing which bucket a statement belongs in tells you how carefully to verify it and how seriously to treat a violation.
+
+## How to read a forum thread
+
+A forum thread is a conversation, not a citation. Before you act on a post, triage it with six questions.
+
+| Question | Why it matters |
+| --- | --- |
+| When was it posted? | Rules, radios, and band plans change. A 2018 answer may be stale. |
+| Where is the poster? | Band plans and repeater coordination are regional; a European answer may not apply in the US. |
+| What license class, band, and mode? | A General-class HF answer may not apply to a Technician on 2 meters. |
+| Is it regulation, convention, or etiquette? | Only the first is law. The second is local practice. The third is manners. |
+| Does the poster cite a source? | A link to Part 97 or the ARRL chart is checkable. "Trust me" is not. |
+| Is there consensus, and does it match the authority? | Ten people can repeat the same wrong answer. Check the source. |
+
+Then write a short claim card before you act:
+
+```text
+Claim:
+Where I saw it:
+Date / region / license class / band / mode:
+Claim type (regulation / convention / etiquette):
+Official source checked:
+What I will do:
+```
+
+If the claim could affect safety or legality and you cannot verify it, do not act on it. Ask a club, check the official source, or wait. The five-minute check below turns the card into a decision.
 
 ## Five-minute verification check
 

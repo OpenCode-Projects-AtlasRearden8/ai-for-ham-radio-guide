@@ -4,6 +4,7 @@ const { test, before } = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const crypto = require('node:crypto');
 
 const { build, ROOT, DOCS_DIR, SITE_DIR } = require('../tools/build.js');
 
@@ -137,7 +138,13 @@ test('LICENSE contains the exact Asdale Dynamics copyright line', () => {
 test('README credits Asdale Dynamics, LLC and links the license', () => {
   const readme = read(README_PATH);
   assert.ok(readme.includes('Asdale Dynamics, LLC'), 'README must credit Asdale Dynamics, LLC');
+  assert.ok(readme.includes('Copyright (c) 2026 Asdale Dynamics, LLC'), 'README must carry the copyright line');
   assert.ok(readme.includes('MIT License'), 'README must reference the MIT License');
+  const licensePage = read(path.join(SITE_DIR, 'license.html'));
+  assert.ok(
+    licensePage.includes('Copyright (c) 2026 Asdale Dynamics, LLC'),
+    'site license page must carry the copyright line'
+  );
 });
 
 test('package.json exposes an offline test command', () => {
@@ -152,9 +159,11 @@ test('build produces the expected static site', () => {
     'index.html',
     'styles.css',
     'license.html',
+    'printables.html',
     'printables/band-plan-card.html',
     'printables/log-sheet.html',
     'printables/safety-checklist.html',
+    'printables/antenna-worksheet.html',
   ];
   for (const file of expected) {
     assert.ok(fs.existsSync(path.join(SITE_DIR, file)), 'missing build output: ' + file);
@@ -188,6 +197,7 @@ test('printables are complete, printable, and credited', () => {
     { file: 'band-plan-card.html', marker: '146.520' },
     { file: 'log-sheet.html', marker: 'Time UTC' },
     { file: 'safety-checklist.html', marker: 'The stop rule' },
+    { file: 'antenna-worksheet.html', marker: 'Antenna Project Worksheet' },
   ];
   for (const { file, marker } of printables) {
     const html = read(path.join(PRINTABLE_DIR, file));
@@ -254,4 +264,148 @@ test('published content contains no obvious secrets or personal data', () => {
       assert.equal(pattern.test(content), false, path.relative(ROOT, file) + ' may contain a secret');
     }
   }
+});
+
+test('the manual covers every required topic and document', () => {
+  const required = [
+    'index.md',
+    '01-getting-started.md',
+    '02-ai-assisted-license-study.md',
+    '03-jargon-decoder.md',
+    '04-band-plans-and-privileges.md',
+    '05-antenna-and-shack-planning.md',
+    '06-contact-logging.md',
+    '07-verifying-rules-arrl-fcc.md',
+    '08-safety-checklists.md',
+    '09-projects-and-next-steps.md',
+    '10-antenna-notebook.md',
+    'printables.md',
+  ];
+  for (const doc of required) {
+    assert.ok(fs.existsSync(path.join(DOCS_DIR, doc)), 'missing required document: ' + doc);
+  }
+
+  const corpus = markdownDocs().map((doc) => read(path.join(DOCS_DIR, doc))).join('\n').toLowerCase();
+  const topics = [
+    ['AI-assisted study', /ai-assisted|ai tutor/],
+    ['jargon decoding', /jargon/],
+    ['band plans', /band plan/],
+    ['antenna planning', /antenna/],
+    ['shack planning', /shack/],
+    ['contact logging', /log/],
+    ['rule verification', /part 97|arrl|fcc/],
+    ['safety', /safety/],
+    ['forum threads', /forum/],
+    ['antenna notes', /antenna notebook|antenna notes/],
+  ];
+  for (const [name, pattern] of topics) {
+    assert.ok(pattern.test(corpus), 'manual should cover ' + name);
+  }
+});
+
+test('the antenna notebook and worksheet close the antenna-notes gap', () => {
+  const notebook = read(path.join(DOCS_DIR, '10-antenna-notebook.md'));
+  assert.ok(wordCount(notebook) >= 500, 'antenna notebook should be substantive');
+  assert.match(notebook, /antenna worksheet/i, 'notebook should point to the worksheet');
+
+  const worksheet = read(path.join(PRINTABLE_DIR, 'antenna-worksheet.html'));
+  for (const marker of ['SWR', 'Feed point', 'Changes and results', 'Copyright (c) 2026 Asdale Dynamics, LLC', '@media print']) {
+    assert.ok(worksheet.includes(marker), 'antenna worksheet should include ' + marker);
+  }
+  assert.equal(worksheet.includes('<input'), false, 'antenna worksheet should be hand-fillable');
+});
+
+test('the manual, site, and README keep the official-rules disclaimer', () => {
+  const index = read(path.join(DOCS_DIR, 'index.md'));
+  assert.match(index, /not a substitute|never replaces/i, 'manual should disclaim authority');
+  const siteIndex = read(path.join(SITE_DIR, 'index.html'));
+  assert.match(siteIndex, /Verify before you transmit/i, 'site should show the verification notice');
+  assert.match(siteIndex, /official rules|Part 97/i, 'site should name the official source');
+  const readme = read(README_PATH);
+  assert.match(readme, /never replaces|not a substitute/i, 'README should disclaim authority');
+});
+
+test('the build is deterministic', () => {
+  function snapshot() {
+    const map = new Map();
+    for (const file of walk(SITE_DIR)) {
+      const relative = path.relative(SITE_DIR, file);
+      map.set(relative, crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex'));
+    }
+    return map;
+  }
+
+  const first = snapshot();
+  build();
+  const second = snapshot();
+  assert.deepEqual([...second.keys()].sort(), [...first.keys()].sort(), 'build output file set should be stable');
+  for (const [file, hash] of first) {
+    assert.equal(second.get(file), hash, 'build output changed for ' + file);
+  }
+});
+
+test('the site is local-first with no external scripts or assets', () => {
+  for (const file of walk(SITE_DIR)) {
+    if (!file.endsWith('.html')) continue;
+    const html = read(file);
+    assert.equal(/<script\b/i.test(html), false, path.basename(file) + ' should not use scripts');
+    assert.equal(
+      /<(?:link|img)[^>]+(?:href|src)="https?:/i.test(html),
+      false,
+      path.basename(file) + ' should not load external assets'
+    );
+  }
+  const css = read(path.join(SITE_DIR, 'styles.css'));
+  assert.equal(/@import\s+url\(\s*['"]?https?:/i.test(css), false, 'CSS should not import remote assets');
+  assert.match(css, /@media print/, 'CSS should include print styles');
+});
+
+test('site navigation includes every document', () => {
+  const index = read(path.join(SITE_DIR, 'index.html'));
+  for (const doc of markdownDocs()) {
+    const page = doc.replace(/\.md$/, '.html');
+    assert.ok(index.includes('href="' + page + '"'), 'navigation should link ' + page);
+  }
+});
+
+test('README documents the project accurately', () => {
+  const readme = read(README_PATH);
+  const headings = [
+    '## At a glance',
+    '## Why this exists',
+    '## Who this is for',
+    '## What you get',
+    '## Quick start',
+    '## Usage',
+    '## Manual contents',
+    '## Project layout',
+    '## Accuracy and sources',
+    '## Testing and verification',
+    '## License and credit',
+  ];
+  for (const heading of headings) {
+    assert.ok(readme.includes(heading), 'README should have ' + heading);
+  }
+
+  const docs = markdownDocs();
+  const total = docs.reduce((sum, doc) => sum + wordCount(read(path.join(DOCS_DIR, doc))), 0);
+  assert.ok(readme.includes(docs.length + ' documents'), 'README should state the document count');
+  assert.ok(readme.includes(total.toLocaleString('en-US')), 'README should state the current word count');
+});
+
+test('the printables page links all four printables', () => {
+  const page = read(path.join(DOCS_DIR, 'printables.md'));
+  for (const file of ['band-plan-card.html', 'log-sheet.html', 'safety-checklist.html', 'antenna-worksheet.html']) {
+    assert.ok(page.includes(file), 'printables page should link ' + file);
+  }
+});
+
+test('no GitHub Actions workflow files are present', () => {
+  assert.equal(fs.existsSync(path.join(ROOT, '.github', 'workflows')), false, 'workflow files are not allowed');
+});
+
+test('package.json declares no third-party dependencies', () => {
+  const pkg = JSON.parse(read(PACKAGE_PATH));
+  assert.equal(pkg.dependencies, undefined, 'no runtime dependencies expected');
+  assert.equal(pkg.devDependencies, undefined, 'no development dependencies expected');
 });

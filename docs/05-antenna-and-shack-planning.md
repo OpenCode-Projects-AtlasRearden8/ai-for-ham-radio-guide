@@ -101,6 +101,10 @@ If you use batteries, follow the manufacturer's charging instructions. Lithium-b
 
 Climb one stage at a time. Each stage should teach you something and solve a real problem you have actually encountered.
 
+## Write down what you build
+
+The antenna that works is the one you can reproduce. Before you build, write the plan in a notebook; after you build, write the measurements. The [antenna notebook](10-antenna-notebook.md) chapter gives you the fields and the one-variable rule, and the [printable antenna worksheet](../printable/antenna-worksheet.html) gives you a page to fill in. A five-minute entry now saves an afternoon of guessing later.
+
 ## The planning checklist
 
 Before you buy or build, write down:

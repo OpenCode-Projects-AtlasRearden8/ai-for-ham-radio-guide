@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Antenna Project Worksheet — Ham Radio Beginner Field Manual</title>
+  <style>
+    :root {
+      --ink: #111;
+      --rule: #444;
+      --accent: #0f5c56;
+      --warm: #b4531f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f4f1ea;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 10pt;
+      line-height: 1.35;
+    }
+    .sheet {
+      width: 8.5in;
+      min-height: 11in;
+      margin: 0.35in auto;
+      padding: 0.4in 0.45in;
+      background: #fff;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.18);
+    }
+    header {
+      border-bottom: 3px solid var(--accent);
+      padding-bottom: 0.1in;
+      margin-bottom: 0.12in;
+    }
+    h1 {
+      margin: 0;
+      font-size: 19pt;
+      color: var(--accent);
+    }
+    .sub {
+      margin: 0.03in 0 0;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 8.5pt;
+      color: #444;
+    }
+    .meta {
+      margin-top: 0.06in;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 8.5pt;
+    }
+    .meta span {
+      display: inline-block;
+      min-width: 1.5in;
+      border-bottom: 1px solid var(--rule);
+    }
+    h2 {
+      font-size: 10.5pt;
+      margin: 0.13in 0 0.05in;
+      color: var(--warm);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 9pt;
+    }
+    th, td {
+      border: 1px solid var(--rule);
+      padding: 3px 6px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: var(--accent);
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 8pt;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+    .fields td { height: 0.28in; }
+    .fields td:first-child {
+      width: 32%;
+      background: #f6f4ef;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 8.5pt;
+      font-weight: bold;
+    }
+    .sweep td { height: 0.25in; }
+    .sweep td:first-child { width: 26%; }
+    .sweep td:nth-child(2) { width: 18%; }
+    .changes td { height: 0.27in; }
+    .changes td:first-child { width: 20%; }
+    .changes td:nth-child(2) { width: 40%; }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.16in;
+    }
+    .checks {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 8.5pt;
+      columns: 2;
+      column-gap: 0.2in;
+    }
+    .checks li {
+      display: flex;
+      gap: 0.06in;
+      align-items: flex-start;
+      margin: 0.03in 0;
+      break-inside: avoid;
+    }
+    .box {
+      flex: 0 0 auto;
+      width: 0.12in;
+      height: 0.12in;
+      border: 1.5px solid var(--ink);
+      margin-top: 0.02in;
+      background: #fff;
+    }
+    .note {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 8pt;
+      color: #444;
+      margin: 0.05in 0 0;
+    }
+    footer {
+      margin-top: 0.1in;
+      border-top: 1px solid var(--rule);
+      padding-top: 0.06in;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 7pt;
+      color: #444;
+      display: flex;
+      justify-content: space-between;
+      gap: 0.2in;
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet {
+        width: auto;
+        min-height: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+      @page { size: letter portrait; margin: 0.4in; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <header>
+      <h1>Antenna Project Worksheet</h1>
+      <p class="sub">Ham Radio Beginner Field Manual &middot; One page per antenna &middot; Record one change at a time</p>
+      <p class="meta">Call sign: <span></span> &nbsp; Project / antenna name: <span></span></p>
+    </header>
+
+    <h2>Design and build</h2>
+    <table class="fields">
+      <tbody>
+        <tr><td>Date started</td><td></td><td>Band / design frequency</td><td></td></tr>
+        <tr><td>Antenna type</td><td></td><td>Calculated length</td><td></td></tr>
+        <tr><td>Actual cut length</td><td></td><td>Feed point height</td><td></td></tr>
+        <tr><td>Orientation / mounting</td><td></td><td>Feedline type and length</td><td></td></tr>
+        <tr><td>Connectors</td><td></td><td>Balun / choke</td><td></td></tr>
+        <tr><td>Surroundings</td><td colspan="3"></td></tr>
+      </tbody>
+    </table>
+
+    <h2>SWR sweep</h2>
+    <table class="sweep">
+      <thead>
+        <tr><th>Frequency</th><th>SWR</th><th>Radio / power</th><th>Notes</th></tr>
+      </thead>
+      <tbody>
+        <tr><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+    <p class="note">Record several frequencies, not just one. A sweep shows where the antenna is actually resonant.</p>
+
+    <div class="two-col">
+      <section>
+        <h2>Changes and results</h2>
+        <table class="changes">
+          <thead>
+            <tr><th>Date</th><th>Change</th><th>Result</th></tr>
+          </thead>
+          <tbody>
+            <tr><td></td><td></td><td></td></tr>
+            <tr><td></td><td></td><td></td></tr>
+            <tr><td></td><td></td><td></td></tr>
+            <tr><td></td><td></td><td></td></tr>
+            <tr><td></td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>Contacts and next step</h2>
+        <table class="fields">
+          <tbody>
+            <tr><td>Best contact / distance</td><td></td></tr>
+            <tr><td>Noise or issues</td><td></td></tr>
+            <tr><td>Next thing to try</td><td></td></tr>
+            <tr><td>Date reviewed</td><td></td></tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+
+    <h2>Safety quick check</h2>
+    <ul class="checks">
+      <li><span class="box"></span><span>Power lines located; antenna cannot fall or blow into them.</span></li>
+      <li><span class="box"></span><span>Weather suitable; no lightning, high wind, ice, or wet conditions.</span></li>
+      <li><span class="box"></span><span>Ladder level, locked, and rated for my weight.</span></li>
+      <li><span class="box"></span><span>Second person present and aware of the plan.</span></li>
+      <li><span class="box"></span><span>Eye protection, gloves, and closed-toe shoes on.</span></li>
+      <li><span class="box"></span><span>Permission from the property owner or landlord.</span></li>
+      <li><span class="box"></span><span>People kept away from the antenna during transmission.</span></li>
+      <li><span class="box"></span><span>Lowest power used for the test; SWR checked before long transmissions.</span></li>
+    </ul>
+
+    <footer>
+      <span>This worksheet is a personal record, not a regulation. Verify antenna safety and RF exposure guidance against current FCC and ARRL sources. See the Safety-Minded Checklists chapter.</span>
+      <span>Copyright (c) 2026 Asdale Dynamics, LLC</span>
+    </footer>
+  </div>
+</body>
+</html>

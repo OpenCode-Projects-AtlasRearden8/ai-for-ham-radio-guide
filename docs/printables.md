@@ -1,6 +1,6 @@
 # Printable Cards, Log Sheets, and Checklists
 
-These pages are designed to be printed, written on, and kept near the radio. Each one is a single self-contained HTML file with print styles, so it works offline and does not need a build step. Open it in a browser, choose Print, and select portrait or landscape as noted.
+These four pages are designed to be printed, written on, and kept near the radio. Each one is a single self-contained HTML file with print styles, so it works offline and does not need a build step. Open it in a browser, choose Print, and select portrait or landscape as noted.
 
 The printables are helpers, not authorities. The band-plan card in particular is a bookmark to the official ARRL chart and Part 97. Always confirm current privileges and local repeater details before you transmit.
 
@@ -33,11 +33,17 @@ A checkbox page covering antenna work, transmitting, electrical safety, RF expos
 
 The checklist is general education. It does not replace local codes, manufacturer instructions, or professional advice. For service-panel work, hire a licensed electrician. In an emergency, call your local emergency number.
 
+## Antenna project worksheet
+
+[Open the printable antenna worksheet](../printable/antenna-worksheet.html)
+
+A one-page record for a single antenna: design and build fields, an SWR sweep table, a changes-and-results log, contacts and the next step, and a short safety check. Use it with [Your Antenna Notebook](10-antenna-notebook.md) so each change has a date, a measurement, and a result.
+
 ## How to print well
 
 1. Open the printable in a browser such as Firefox, Chrome, or Safari.
 2. Open the print dialog (usually Ctrl+P or Cmd+P).
-3. Choose portrait orientation for the log sheet and safety checklist; the band-plan card is designed for portrait but also reads well in landscape.
+3. Choose portrait orientation for the log sheet, safety checklist, and antenna worksheet; the band-plan card is designed for portrait but also reads well in landscape.
 4. Enable "background graphics" if your browser offers it, so the shaded table headers print.
 5. Check the preview before printing, and reduce the scale if content spills onto a second page.
 6. Use plain paper for drafts and card stock for the card you will keep.

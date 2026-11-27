@@ -10,7 +10,7 @@ The goal is not to replace the official rules. It is to help you build a calm, r
 
 - A plain-English field manual that connects study, operating, logging, and safety.
 - A set of printable cards and sheets you can take to the desk, the car, or a park.
-- A method for checking rules against primary sources instead of random forum posts.
+- A method for triaging forum threads and checking rules against primary sources.
 - A starter path that keeps the first year small, affordable, and safe.
 
 ## What this manual is not
@@ -34,7 +34,8 @@ Read the first three chapters in order. They give you the vocabulary and the wor
 7. [Verifying Rules Against ARRL and FCC](07-verifying-rules-arrl-fcc.md) teaches a source hierarchy and a five-minute check.
 8. [Safety-Minded Checklists](08-safety-checklists.md) covers electrical, RF, antenna, battery, and field safety.
 9. [Projects and Next Steps](09-projects-and-next-steps.md) lists beginner projects, nets, and ways to keep learning.
-10. [Printable Cards, Log Sheets, and Checklists](printables.md) collects the print-ready pages.
+10. [Your Antenna Notebook](10-antenna-notebook.md) turns measurements and changes into a record you can trust.
+11. [Printable Cards, Log Sheets, and Checklists](printables.md) collects the print-ready pages.
 
 ## The ten-minute starter
 

@@ -1,10 +1,10 @@
 # 9. Projects and Next Steps
 
-The license is the beginning of a hobby, not the end of a course. The operators who stay with radio are the ones who keep a small project on the bench and a reason to get on the air. This chapter gives you ten beginner projects, a six-month path, and the communities that make the hobby stick.
+The license is the beginning of a hobby, not the end of a course. The operators who stay with radio are the ones who keep a small project on the bench and a reason to get on the air. This chapter gives you eleven beginner projects, a six-month path, and the communities that make the hobby stick.
 
 Pick one project, finish it, and log what you learn. That is a better use of a weekend than buying gear for a station you have not built yet.
 
-## Ten projects worth your time
+## Eleven projects worth your time
 
 | Project | Difficulty | Rough cost | Why it is worth it |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@ Pick one project, finish it, and log what you learn. That is a better use of a w
 | 8. Work an FM satellite | Medium | $50–$150 | Teaches Doppler, timing, and directional antennas |
 | 9. Learn enough CW for a contact | Medium to hard | $20–$60 | Opens efficient weak-signal operating and a classic skill |
 | 10. Upgrade to General | Medium | Exam fee | Opens large parts of HF and worldwide contacts |
+| 11. Start an antenna notebook | Easy | Free | Turns measurements into a record you can repeat and share |
 
 ### Project 1 in detail: the 2-meter dipole
 
@@ -69,6 +70,7 @@ If you feel stuck, the answer is usually a person, not a purchase. Ask a club me
 ## What to do this week
 
 - Print the [band-plan card](../printable/band-plan-card.html) and the [log sheet](../printable/log-sheet.html).
+- Start an antenna notebook page with your current antenna and one SWR sweep, using the [printable worksheet](../printable/antenna-worksheet.html).
 - Pick one project from the table above and put a date on your calendar.
 - Find one local club or net and add it to the same calendar.
 - Run the [five-minute verification check](07-verifying-rules-arrl-fcc.md) on one claim you have heard recently.

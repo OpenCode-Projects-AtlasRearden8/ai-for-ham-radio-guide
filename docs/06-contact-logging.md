@@ -62,7 +62,7 @@ A practical path:
 
 **ADIF** is a plain-text format for exchanging log data between programs. If a logger cannot export ADIF, treat that as a warning sign.
 
-**LoTW** (Logbook of The World) is ARRL's electronic confirmation system. You upload your log, the other station uploads theirs, and matching contacts are confirmed. It is popular for awards and requires a identity-verification setup, so follow ARRL's current instructions.
+**LoTW** (Logbook of The World) is ARRL's electronic confirmation system. You upload your log, the other station uploads theirs, and matching contacts are confirmed. It is popular for awards and requires an identity-verification setup, so follow ARRL's current instructions.
 
 **QSL cards** are physical or electronic confirmations. You are not required to send one, and you are not required to answer every card, though most operators do. A simple card with your call sign, the contact details, and a short note is a classic courtesy.
 
