@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Safety Checklist — Ham Radio Beginner Field Manual</title>
+  <style>
+    :root {
+      --ink: #111;
+      --rule: #444;
+      --accent: #0f5c56;
+      --warm: #b4531f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f4f1ea;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 10pt;
+      line-height: 1.35;
+    }
+    .sheet {
+      width: 8.5in;
+      min-height: 11in;
+      margin: 0.35in auto;
+      padding: 0.4in 0.45in;
+      background: #fff;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.18);
+    }
+    header {
+      border-bottom: 3px solid var(--accent);
+      padding-bottom: 0.1in;
+      margin-bottom: 0.12in;
+    }
+    h1 {
+      margin: 0;
+      font-size: 19pt;
+      color: var(--accent);
+    }
+    .sub {
+      margin: 0.03in 0 0;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 8.5pt;
+      color: #444;
+    }
+    .meta {
+      margin-top: 0.06in;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 8.5pt;
+    }
+    .meta span {
+      display: inline-block;
+      min-width: 1.5in;
+      border-bottom: 1px solid var(--rule);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.12in 0.2in;
+    }
+    section {
+      break-inside: avoid;
+      border: 1px solid var(--rule);
+      padding: 0.07in 0.1in 0.09in;
+      background: #fcfbf8;
+    }
+    section.wide { grid-column: 1 / -1; }
+    h2 {
+      margin: 0 0 0.05in;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 9.5pt;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--warm);
+      border-bottom: 1px solid #ddd6c8;
+      padding-bottom: 0.03in;
+    }
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    li {
+      display: flex;
+      gap: 0.08in;
+      align-items: flex-start;
+      margin: 0.035in 0;
+      font-size: 9pt;
+    }
+    .box {
+      flex: 0 0 auto;
+      width: 0.13in;
+      height: 0.13in;
+      border: 1.5px solid var(--ink);
+      margin-top: 0.025in;
+      background: #fff;
+    }
+    .stop {
+      grid-column: 1 / -1;
+      border: 2px solid var(--warm);
+      background: #fdf6f0;
+      padding: 0.08in 0.12in;
+    }
+    .stop h2 { color: var(--warm); border-bottom: none; margin-bottom: 0.02in; }
+    .stop p { margin: 0; font-size: 9pt; }
+    footer {
+      margin-top: 0.12in;
+      border-top: 1px solid var(--rule);
+      padding-top: 0.06in;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 7.5pt;
+      color: #444;
+      display: flex;
+      justify-content: space-between;
+      gap: 0.2in;
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet {
+        width: auto;
+        min-height: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+      @page { size: letter portrait; margin: 0.4in; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <header>
+      <h1>Station Safety Checklist</h1>
+      <p class="sub">Ham Radio Beginner Field Manual &middot; Run the relevant section before you start</p>
+      <p class="meta">Station call: <span></span> &nbsp; Date: <span></span></p>
+    </header>
+
+    <div class="grid">
+      <section>
+        <h2>Before any antenna project</h2>
+        <ul>
+          <li><span class="box"></span><span>Power lines located; the antenna cannot fall or blow into them.</span></li>
+          <li><span class="box"></span><span>A second person knows the plan and is present.</span></li>
+          <li><span class="box"></span><span>Weather is suitable: no lightning, high wind, ice, or wet conditions.</span></li>
+          <li><span class="box"></span><span>Ladder is level, locked, and rated for my weight.</span></li>
+          <li><span class="box"></span><span>Eye protection, gloves, and closed-toe shoes are on.</span></li>
+          <li><span class="box"></span><span>Buried utilities checked before digging or setting a mast.</span></li>
+          <li><span class="box"></span><span>Permission obtained from the property owner or landlord.</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Before transmitting</h2>
+        <ul>
+          <li><span class="box"></span><span>Antenna and feedline connected; connectors secure.</span></li>
+          <li><span class="box"></span><span>Frequency and mode are allowed by my license class.</span></li>
+          <li><span class="box"></span><span>I listened first; the frequency is not in use.</span></li>
+          <li><span class="box"></span><span>SWR is acceptable for this antenna and band.</span></li>
+          <li><span class="box"></span><span>No one is touching or standing next to the antenna.</span></li>
+          <li><span class="box"></span><span>People are at a safe distance for the power and frequency.</span></li>
+          <li><span class="box"></span><span>I know my call sign and the identification rule.</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Electrical safety</h2>
+        <ul>
+          <li><span class="box"></span><span>Power supply or charger is rated for the radio.</span></li>
+          <li><span class="box"></span><span>Power strip has a breaker and is not daisy-chained.</span></li>
+          <li><span class="box"></span><span>Cords are not frayed, pinched, or under rugs.</span></li>
+          <li><span class="box"></span><span>Liquids are away from the radio and power supply.</span></li>
+          <li><span class="box"></span><span>Outdoor connections are weatherproofed and strain-relieved.</span></li>
+          <li><span class="box"></span><span>Station bonded to one ground point, done correctly.</span></li>
+          <li><span class="box"></span><span>Fire extinguisher within reach; main breaker location known.</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>RF exposure</h2>
+        <ul>
+          <li><span class="box"></span><span>I know the antenna's location relative to people.</span></li>
+          <li><span class="box"></span><span>I checked RF exposure guidance for my power and antenna.</span></li>
+          <li><span class="box"></span><span>I keep people away from antennas during transmission.</span></li>
+          <li><span class="box"></span><span>I do not touch an antenna while transmitting.</span></li>
+          <li><span class="box"></span><span>I use the lowest power that makes the contact.</span></li>
+          <li><span class="box"></span><span>I considered duty cycle for long transmissions.</span></li>
+          <li><span class="box"></span><span>Anyone with a medical implant has consulted their doctor.</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Batteries and charging</h2>
+        <ul>
+          <li><span class="box"></span><span>Using the manufacturer's or correctly rated charger.</span></li>
+          <li><span class="box"></span><span>Charging on a nonflammable surface, not carpet or paper.</span></li>
+          <li><span class="box"></span><span>Battery inspected for swelling, punctures, leaks, or heat.</span></li>
+          <li><span class="box"></span><span>Terminals never shorted; loose cells carried safely.</span></li>
+          <li><span class="box"></span><span>Lead-acid batteries in a ventilated area, away from sparks.</span></li>
+          <li><span class="box"></span><span>Damaged batteries retired and recycled properly.</span></li>
+          <li><span class="box"></span><span>I know to move away and call for help if a lithium battery smokes.</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Soldering and small projects</h2>
+        <ul>
+          <li><span class="box"></span><span>Iron has a stand and is away from the bench edge.</span></li>
+          <li><span class="box"></span><span>Eye protection on; area ventilated.</span></li>
+          <li><span class="box"></span><span>No flammable items near the iron.</span></li>
+          <li><span class="box"></span><span>Iron unplugged when finished.</span></li>
+          <li><span class="box"></span><span>Fire-safe surface and small extinguisher nearby.</span></li>
+          <li><span class="box"></span><span>Not soldering a live circuit.</span></li>
+          <li><span class="box"></span><span>Voltage and current checked before applying power.</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Field operations and POTA</h2>
+        <ul>
+          <li><span class="box"></span><span>Someone knows where I am and when I expect to return.</span></li>
+          <li><span class="box"></span><span>Weather and trail or park conditions checked.</span></li>
+          <li><span class="box"></span><span>Water, food, sun protection, and clothing packed.</span></li>
+          <li><span class="box"></span><span>Charged phone and offline map available.</span></li>
+          <li><span class="box"></span><span>Battery charged with a backup power plan.</span></li>
+          <li><span class="box"></span><span>Antenna clear of power lines and paths.</span></li>
+          <li><span class="box"></span><span>Park rules followed; leave-no-trace practices used.</span></li>
+          <li><span class="box"></span><span>Headlamp packed; plan to finish before dark.</span></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Vehicle installation</h2>
+        <ul>
+          <li><span class="box"></span><span>Power fused at the battery; wire gauge adequate.</span></li>
+          <li><span class="box"></span><span>Antenna mount does not block airbags, mirrors, or view.</span></li>
+          <li><span class="box"></span><span>Cables secured away from wheel and pedals.</span></li>
+          <li><span class="box"></span><span>Radio mounted so it cannot become a projectile.</span></li>
+          <li><span class="box"></span><span>I do not operate while driving if it distracts me.</span></li>
+          <li><span class="box"></span><span>Passengers are not exposed to the antenna at high power.</span></li>
+          <li><span class="box"></span><span>Installation checked for chafing and loose connections.</span></li>
+        </ul>
+      </section>
+
+      <section class="stop">
+        <h2>The stop rule</h2>
+        <p>If something feels wrong &mdash; a strange smell, a hot connector, a buzzing supply, a tingling chassis, a swaying mast, or a gut feeling &mdash; power down, step back, and investigate. No contact is worth an injury. In an emergency, call your local emergency number.</p>
+      </section>
+    </div>
+
+    <footer>
+      <span>General education only. Does not replace local codes, manufacturer instructions, or professional advice. For service-panel work, hire a licensed electrician.</span>
+      <span>Copyright (c) 2026 Asdale Dynamics, LLC</span>
+    </footer>
+  </div>
+</body>
+</html>

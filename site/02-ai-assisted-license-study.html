@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2. AI-Assisted License Study · Ham Radio Beginner Field Manual</title>
+  <meta name="description" content="2. AI-Assisted License Study — Ham Radio Beginner Field Manual">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="brand"><a href="index.html">Ham Radio Beginner Field Manual</a></p>
+      <nav aria-label="Manual contents">
+        <ul>
+        <li><a href="index.html">Start Here</a></li>
+        <li><a href="01-getting-started.html">1. Your First 30 Days</a></li>
+        <li><a href="02-ai-assisted-license-study.html" aria-current="page">2. AI-Assisted License Study</a></li>
+        <li><a href="03-jargon-decoder.html">3. Jargon Decoder</a></li>
+        <li><a href="04-band-plans-and-privileges.html">4. Band Plans and Privileges</a></li>
+        <li><a href="05-antenna-and-shack-planning.html">5. Antenna and Shack Planning</a></li>
+        <li><a href="06-contact-logging.html">6. Contact Logging</a></li>
+        <li><a href="07-verifying-rules-arrl-fcc.html">7. Verifying Rules Against ARRL and FCC</a></li>
+        <li><a href="08-safety-checklists.html">8. Safety-Minded Checklists</a></li>
+        <li><a href="09-projects-and-next-steps.html">9. Projects and Next Steps</a></li>
+        <li><a href="printables.html">Printable Cards, Log Sheets, and Checklists</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <article class="prose">
+<h1 id="2-ai-assisted-license-study">2. AI-Assisted License Study</h1>
+<p>AI is a patient tutor that never gets tired of your questions. It can explain impedance matching at 1 a.m., turn a regulation into a plain sentence, generate a quiz, and pretend to be an elmer (a ham radio mentor) who asks you follow-up questions. It can also be confidently wrong. This chapter shows you how to get the first benefit without swallowing the second.</p>
+<p>The method has three parts: <strong>explain</strong>, <strong>retrieve</strong>, and <strong>verify</strong>. AI is excellent at the first two and unreliable at the third, so you keep verification in human hands and official sources.</p>
+<h2 id="explain-turn-a-dense-idea-into-plain-english">Explain: turn a dense idea into plain English</h2>
+<p>Ask for an explanation at your level, then ask for a second explanation using an analogy from your own life. A registered nurse, for example, can ask AI to compare a tuned circuit to a fluid balance problem. The analogy does not have to be perfect; it just has to give your brain a hook.</p>
+<p>Copy this prompt:</p>
+<pre><code class="language-text">You are a patient amateur radio instructor. Explain [topic] to a complete
+beginner in under 200 words. Use one everyday analogy. Then list the three
+facts I most need to remember for the US Technician exam. End by naming one
+thing that is commonly misunderstood about this topic.</code></pre>
+<p>Replace <code>[topic]</code> with something small: &quot;standing wave ratio,&quot; &quot;why a dipole is cut to a fraction of a wavelength,&quot; &quot;what a CTCSS tone does,&quot; or &quot;the difference between simplex and a repeater.&quot;</p>
+<p>Then ask a follow-up that forces precision:</p>
+<pre><code class="language-text">Now explain the same topic again, but this time tell me where the analogy
+breaks down and what it would mislead me into believing.</code></pre>
+<p>That second question is where AI earns its keep. A tutor that only sounds confident is less useful than one that marks the edges of its own analogy.</p>
+<h2 id="retrieve-quiz-yourself-not-just-read">Retrieve: quiz yourself, not just read</h2>
+<p>Recognition is not recall. Reading an explanation feels good and teaches less than being asked to produce the answer. Use AI to generate short-answer questions, then answer them out loud before you look.</p>
+<pre><code class="language-text">Create 10 short-answer practice questions for the US Technician exam on
+[band plans / electrical principles / operating practices]. Do not show the
+answers yet. Ask them one at a time and wait for my reply. After each reply,
+tell me whether I am correct, correct me gently, and give the official rule
+or concept in one sentence.</code></pre>
+<p>Two rules make this work:</p>
+<ol>
+<li><strong>Answer before you peek.</strong> The struggle to recall is the learning.</li>
+<li><strong>Say &quot;I don't know&quot; out loud.</strong> AI can then teach the gap instead of grading a lucky guess.</li>
+</ol>
+<p>For spaced repetition, ask AI to build a simple schedule:</p>
+<pre><code class="language-text">I can study 20 minutes a day for four weeks. Build a spaced-repetition plan
+for the Technician question pool. Group topics into short daily sessions and
+schedule reviews of earlier material. Keep each day under 20 minutes.</code></pre>
+<h2 id="verify-keep-the-official-pool-and-rules-in-charge">Verify: keep the official pool and rules in charge</h2>
+<p>The US question pools are public. The National Conference of Volunteer Examiner Coordinators (NCVEC) publishes them, and study sites such as HamStudy and QRZ present the same questions with explanations. The exam itself is 35 questions, and you need 26 correct to pass each element.</p>
+<p>AI does not have a guaranteed copy of the current pool, and it may invent a plausible question that is not on it. So:</p>
+<ul>
+<li>Treat AI-generated questions as practice for the concept, not as a preview of the exact exam.</li>
+<li>Check any frequency, power limit, or rule claim against the current pool, the ARRL chart, or Part 97.</li>
+<li>If AI says &quot;the rule is...&quot; and you cannot find it in an official source, do not memorize it. Flag it.</li>
+</ul>
+<p>A good verification prompt:</p>
+<pre><code class="language-text">For each claim you just made, mark it as one of: (a) directly stated in
+47 CFR Part 97, (b) a band-plan convention rather than a rule, or
+(c) your best inference. If you are not certain, say &quot;uncertain&quot; instead of
+guessing. Do not invent citations.</code></pre>
+<p>That prompt will not make AI infallible, but it surfaces the difference between a regulation and a habit. That difference matters enormously on the air. The full method is in <a href="07-verifying-rules-arrl-fcc.html">Verifying Rules Against ARRL and FCC</a>.</p>
+<h2 id="studying-after-you-pass">Studying after you pass</h2>
+<p>The exam is a gate, not a graduation. Most beginners study for General next, because it opens large parts of the HF bands and makes worldwide contacts realistic. The same explain-retrieve-verify loop works:</p>
+<ul>
+<li><strong>Explain</strong> a new topic such as &quot;how a balun reduces common-mode current.&quot;</li>
+<li><strong>Retrieve</strong> by drawing the answer from memory on paper.</li>
+<li><strong>Verify</strong> the safety-relevant parts against ARRL and the manufacturer's documentation.</li>
+</ul>
+<p>If you are studying for Extra, resist the urge to let AI summarize the entire pool. Summaries feel efficient and leave shallow memory. Use AI to explain the questions you keep missing, and use the official pool to confirm you are practicing the real thing.</p>
+<h2 id="privacy-and-honesty">Privacy and honesty</h2>
+<p>Two boundaries keep AI study clean:</p>
+<ul>
+<li><strong>Do not paste personal data.</strong> No call sign plus home address, no license documents, no photos of paperwork. Study prompts do not need them.</li>
+<li><strong>Do not use AI to cheat.</strong> The pools are public and the exams are proctored; there is nothing to gain and your reputation as an operator is worth more than a shortcut.</li>
+</ul>
+<h2 id="a-weekly-study-loop-that-fits-a-busy-life">A weekly study loop that fits a busy life</h2>
+<table>
+<thead><tr>
+<th>Day</th>
+<th>20-minute task</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Monday</td>
+<td>AI explains one weak topic; you write a five-line summary from memory</td>
+</tr>
+<tr>
+<td>Tuesday</td>
+<td>Ten short-answer questions, answered out loud</td>
+</tr>
+<tr>
+<td>Wednesday</td>
+<td>Review Monday's summary; fix one error</td>
+</tr>
+<tr>
+<td>Thursday</td>
+<td>Ten new questions from the official pool</td>
+</tr>
+<tr>
+<td>Friday</td>
+<td>Explain a concept to an imaginary new ham in your own words</td>
+</tr>
+<tr>
+<td>Saturday</td>
+<td>One full practice exam, timed</td>
+</tr>
+<tr>
+<td>Sunday</td>
+<td>Rest, or read one page of Part 97 for familiarity</td>
+</tr>
+</tbody></table>
+<p>The point is not to grind. It is to touch the material often, retrieve it honestly, and keep a short list of things to verify. That habit will serve you long after the exam, every time a forum post makes a confident claim about a band plan.</p>
+    </article>
+    <aside class="notice" role="note">
+      <h2>Verify before you transmit</h2>
+      <p>This manual is independent, educational, and beginner-focused. It never replaces the official rules. Always confirm current privileges, band plans, and safety requirements with the FCC (Part 97) and ARRL before operating.</p>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>An independent, beginner-first field manual for newly licensed amateur radio operators.</p>
+      <p>Copyright (c) 2026 Asdale Dynamics, LLC. Released under the <a href="license.html">MIT License</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Band-Plan Quick Card — Ham Radio Beginner Field Manual</title>
+  <style>
+    :root {
+      --ink: #111;
+      --rule: #333;
+      --soft: #eee;
+      --accent: #0f5c56;
+      --warm: #b4531f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f4f1ea;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 11pt;
+      line-height: 1.4;
+    }
+    .sheet {
+      width: 8.5in;
+      min-height: 11in;
+      margin: 0.35in auto;
+      padding: 0.45in 0.5in;
+      background: #fff;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.18);
+    }
+    header {
+      border-bottom: 3px solid var(--accent);
+      padding-bottom: 0.15in;
+      margin-bottom: 0.18in;
+    }
+    h1 {
+      margin: 0;
+      font-size: 21pt;
+      letter-spacing: 0.01em;
+      color: var(--accent);
+    }
+    .sub {
+      margin: 0.04in 0 0;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 9pt;
+      color: #444;
+    }
+    .printdate {
+      margin-top: 0.08in;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 9pt;
+    }
+    .printdate span {
+      display: inline-block;
+      min-width: 1.6in;
+      border-bottom: 1px solid var(--rule);
+    }
+    h2 {
+      font-size: 12.5pt;
+      margin: 0.16in 0 0.06in;
+      color: var(--warm);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 9.5pt;
+    }
+    th, td {
+      border: 1px solid var(--rule);
+      padding: 3px 6px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: var(--accent);
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 8.5pt;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+    tbody tr:nth-child(even) td { background: #f6f4ef; }
+    .mono { font-family: "Courier New", Courier, monospace; font-weight: bold; }
+    .cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.18in;
+    }
+    .verify {
+      border: 2px solid var(--warm);
+      padding: 0.1in 0.12in;
+      background: #fdf6f0;
+    }
+    .verify ul { margin: 0; padding-left: 1.1em; }
+    .verify li { margin: 0.02in 0; }
+    .note {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 8.5pt;
+      color: #333;
+      margin: 0.08in 0 0;
+    }
+    .blank td { height: 0.34in; }
+    footer {
+      margin-top: 0.18in;
+      border-top: 1px solid var(--rule);
+      padding-top: 0.08in;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 7.5pt;
+      color: #444;
+      display: flex;
+      justify-content: space-between;
+      gap: 0.2in;
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet {
+        width: auto;
+        min-height: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+      @page { size: letter portrait; margin: 0.45in; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <header>
+      <h1>Band-Plan Quick Card</h1>
+      <p class="sub">Ham Radio Beginner Field Manual &middot; United States &middot; Technician and General orientation</p>
+      <p class="printdate">Printed: <span></span> &nbsp; My call sign: <span></span></p>
+    </header>
+
+    <div class="cols">
+      <section>
+        <h2>National FM simplex calling</h2>
+        <table>
+          <thead>
+            <tr><th>Band</th><th>Frequency</th><th>Use</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>10 m</td><td class="mono">29.600 MHz</td><td>FM calling</td></tr>
+            <tr><td>6 m</td><td class="mono">52.525 MHz</td><td>FM calling</td></tr>
+            <tr><td>2 m</td><td class="mono">146.520 MHz</td><td>FM calling</td></tr>
+            <tr><td>1.25 m</td><td class="mono">223.500 MHz</td><td>FM calling</td></tr>
+            <tr><td>70 cm</td><td class="mono">446.000 MHz</td><td>FM calling</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Calling frequencies are for making contact. Move to a nearby simplex frequency to talk.</p>
+      </section>
+
+      <section>
+        <h2>Common repeater offsets</h2>
+        <table>
+          <thead>
+            <tr><th>Band</th><th>Offset</th><th>Notes</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>6 m</td><td class="mono">1 MHz</td><td>Regional variation</td></tr>
+            <tr><td>2 m</td><td class="mono">600 kHz</td><td>Plus or minus</td></tr>
+            <tr><td>1.25 m</td><td class="mono">1.6 MHz</td><td>Check locally</td></tr>
+            <tr><td>70 cm</td><td class="mono">5 MHz</td><td>Usually plus</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Offsets and CTCSS tones are set by local coordination and repeater owners, not by the FCC. Get exact values from the owner or a current directory.</p>
+      </section>
+    </div>
+
+    <section class="verify">
+      <h2>Verify before you transmit</h2>
+      <ul>
+        <li>Is this frequency inside a band my license class allows?</li>
+        <li>Is this mode allowed here by both privilege and band plan?</li>
+        <li>Is this a repeater input, output, simplex, satellite, or beacon segment?</li>
+        <li>If it is a repeater, do I have the correct offset and tone?</li>
+        <li>Is anyone already using the frequency? Listen first.</li>
+        <li>Can I identify with my call sign, and do I know the ID rule?</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>My local repeaters</h2>
+      <table class="blank">
+        <thead>
+          <tr><th>Name / location</th><th>Output</th><th>Offset</th><th>Tone</th><th>Notes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td></td><td></td><td></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer>
+      <span>This card is a study aid, not a regulation. Always verify against the current ARRL band plan and 47 CFR Part 97. When they disagree, the official source wins.</span>
+      <span>Copyright (c) 2026 Asdale Dynamics, LLC</span>
+    </footer>
+  </div>
+</body>
+</html>

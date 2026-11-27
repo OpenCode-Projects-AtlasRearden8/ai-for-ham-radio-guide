@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>5. Antenna and Shack Planning · Ham Radio Beginner Field Manual</title>
+  <meta name="description" content="5. Antenna and Shack Planning — Ham Radio Beginner Field Manual">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="brand"><a href="index.html">Ham Radio Beginner Field Manual</a></p>
+      <nav aria-label="Manual contents">
+        <ul>
+        <li><a href="index.html">Start Here</a></li>
+        <li><a href="01-getting-started.html">1. Your First 30 Days</a></li>
+        <li><a href="02-ai-assisted-license-study.html">2. AI-Assisted License Study</a></li>
+        <li><a href="03-jargon-decoder.html">3. Jargon Decoder</a></li>
+        <li><a href="04-band-plans-and-privileges.html">4. Band Plans and Privileges</a></li>
+        <li><a href="05-antenna-and-shack-planning.html" aria-current="page">5. Antenna and Shack Planning</a></li>
+        <li><a href="06-contact-logging.html">6. Contact Logging</a></li>
+        <li><a href="07-verifying-rules-arrl-fcc.html">7. Verifying Rules Against ARRL and FCC</a></li>
+        <li><a href="08-safety-checklists.html">8. Safety-Minded Checklists</a></li>
+        <li><a href="09-projects-and-next-steps.html">9. Projects and Next Steps</a></li>
+        <li><a href="printables.html">Printable Cards, Log Sheets, and Checklists</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <article class="prose">
+<h1 id="5-antenna-and-shack-planning">5. Antenna and Shack Planning</h1>
+<p>An antenna is a piece of metal arranged so that radio energy leaves it efficiently in the direction you want. A shack is the corner where the radio, power, and cables live without becoming a hazard. Both reward a little planning far more than a lot of money.</p>
+<p>This chapter gives you the beginner math, the coax and grounding basics, the RF-safety habits, and a shack layout you can build on a desk. It is not an engineering manual. It is enough to keep you legal, safe, and on the air.</p>
+<blockquote><p>Antenna work involves heights, electricity, weather, and RF energy. Read the <a href="08-safety-checklists.html">Safety-Minded Checklists</a> before climbing, soldering, or transmitting near people. When in doubt, ask a local club or a licensed electrician.</p></blockquote>
+<h2 id="start-with-the-space-you-have">Start with the space you have</h2>
+<p>Before you choose an antenna, answer four questions honestly:</p>
+<ol>
+<li><strong>How much space do I have?</strong> A house with a yard, an apartment balcony, and a hotel room are three different problems.</li>
+<li><strong>How high can I get the feed point?</strong> Height and clearance matter more than antenna price.</li>
+<li><strong>What can I safely support?</strong> A wire in a tree is not the same as a mast you climb.</li>
+<li><strong>What is nearby?</strong> Power lines, metal roofing, stucco with wire mesh, and neighbors all change the picture.</li>
+</ol>
+<p>The best beginner antenna is usually a simple wire or a well-placed vertical, not a complex beam. Simple antennas are cheap, forgiving, and easy to troubleshoot.</p>
+<h2 id="the-two-formulas-you-will-actually-use">The two formulas you will actually use</h2>
+<p>Most beginner antennas are some fraction of a wavelength. Two formulas cover the common cases.</p>
+<table>
+<thead><tr>
+<th>Antenna</th>
+<th>Length in feet</th>
+<th>Length in meters</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Half-wave dipole</td>
+<td>468 ÷ frequency in MHz</td>
+<td>143 ÷ frequency in MHz</td>
+</tr>
+<tr>
+<td>Quarter-wave vertical</td>
+<td>234 ÷ frequency in MHz</td>
+<td>71.3 ÷ frequency in MHz</td>
+</tr>
+</tbody></table>
+<p>For example, a half-wave dipole for 40 meters at 7.15 MHz is about <code>468 ÷ 7.15 = 65.5 feet</code>, or roughly 20 meters. A quarter-wave vertical for the 2-meter calling frequency at 146.52 MHz is about <code>234 ÷ 146.52 = 1.6 feet</code>, or about 19 inches.</p>
+<p>These are starting lengths, not final lengths. Ground, height, wire insulation, and nearby objects all shift the resonance. Cut a little long, install the antenna, measure SWR, and trim in small steps. Never cut to the exact calculated number on the first try.</p>
+<p>For reference, a full wavelength is about <code>300 ÷ frequency in MHz</code> meters, or <code>984 ÷ frequency in MHz</code> feet. That number explains the band nicknames: 2 meters is roughly two meters long at 150 MHz.</p>
+<h2 id="feedline-swr-and-the-honest-role-of-a-tuner">Feedline, SWR, and the honest role of a tuner</h2>
+<p>Coax carries signal from the radio to the antenna. Every coax has loss, and loss rises with frequency and with length. For a beginner:</p>
+<ul>
+<li>Keep the run as short as practical.</li>
+<li>Use cable rated for your band and power.</li>
+<li>Use quality connectors and weatherproof every outdoor connection.</li>
+<li>Do not coil excess coax into a tight, lossy bundle.</li>
+</ul>
+<p>SWR (standing wave ratio) measures how well the antenna matches the radio. A 1:1 match is ideal. Many radios are happy below 2:1, and some will fold back power above that. A high SWR usually means the antenna is not resonant where you think, the connector is bad, or the feedline is damaged.</p>
+<p>An antenna tuner can make a mismatched antenna look acceptable to the radio. That is useful, but a tuner does not remove feedline loss, and it cannot fix a broken connector or a wet coax joint. Use a tuner as a tool, not as a way to avoid fixing the antenna.</p>
+<p>A <strong>balun</strong> connects a balanced antenna, such as a dipole, to unbalanced coax and can reduce unwanted current on the outside of the feedline. Not every antenna needs one, but when a dipole causes RF in the shack or erratic SWR, a proper choke or balun is often the fix.</p>
+<h2 id="grounding-and-lightning-in-plain-terms">Grounding and lightning, in plain terms</h2>
+<p>Grounding is where beginners most often get hurt or create noise. Three ideas matter:</p>
+<ol>
+<li><strong>Bond everything to one point.</strong> Your radio chassis, power supply, and antenna feedline should connect to a common ground point, which then bonds to your home's electrical service ground. Multiple separate grounds can create loops and dangerous differences in potential.</li>
+<li><strong>Use a lightning arrestor on outdoor feedlines.</strong> It gives surge energy a path to ground before it reaches the radio. It is not a guarantee, but it is basic protection.</li>
+<li><strong>Disconnect when not in use.</strong> Many experienced operators disconnect coax and power during storms. No arrestor replaces unplugging.</li>
+</ol>
+<p>Do not improvise a connection to your electrical panel. Work with a licensed electrician for service-ground bonding, and follow local codes and the National Electrical Code. If you rent, get permission before attaching anything to the building.</p>
+<h2 id="rf-safety-without-fear">RF safety without fear</h2>
+<p>Radio-frequency energy heats tissue at high enough levels. The FCC sets exposure limits and expects amateurs to evaluate their stations. The practical rules for a beginner are simple:</p>
+<ul>
+<li><strong>Distance is your best protection.</strong> Keep antennas away from places people spend time, especially at higher power.</li>
+<li><strong>Do not touch an antenna while transmitting.</strong> This includes handheld antennas and mobile whips.</li>
+<li><strong>Start low.</strong> Five watts near your body is a very different situation from 100 watts into a beam.</li>
+<li><strong>Mind duty cycle.</strong> Long digital transmissions and repeated voice transmissions heat both equipment and the environment more than brief contacts.</li>
+<li><strong>Check before you increase power.</strong> Use the ARRL's RF exposure resources and the FCC's OET Bulletin 65 guidance for your actual antenna, power, and distance.</li>
+</ul>
+<p>If you have a medical device such as a pacemaker, talk to your doctor about RF exposure and follow their guidance. This manual is educational and is not medical advice.</p>
+<h2 id="a-shack-that-fits-on-a-desk">A shack that fits on a desk</h2>
+<p>You do not need a dedicated room. You need a surface, power, and a way to keep cables from becoming a trip hazard.</p>
+<ul>
+<li><strong>Desk:</strong> sturdy, at a comfortable height, with the radio at eye level and the microphone within easy reach.</li>
+<li><strong>Power:</strong> a quality power supply or the manufacturer's charger, plugged into a surge-protected strip with a breaker. Avoid daisy-chaining cheap strips.</li>
+<li><strong>Cables:</strong> route them away from walkways, label both ends, and leave a service loop so you can move the radio without yanking connectors.</li>
+<li><strong>Ventilation:</strong> radios get warm. Do not stack them in a closed cabinet.</li>
+<li><strong>Fire safety:</strong> a small ABC or electronics-rated extinguisher within reach, and no flammable clutter around the radio.</li>
+<li><strong>Liquids:</strong> keep drinks off the radio shelf. A spilled cup is a common and expensive accident.</li>
+<li><strong>Lighting:</strong> a small lamp reduces eye strain and makes connector labels readable.</li>
+</ul>
+<p>If you use batteries, follow the manufacturer's charging instructions. Lithium-based packs need the correct charger and should not be charged unattended on a flammable surface. Lead-acid batteries need ventilation and must never be shorted. Battery safety is covered in the <a href="08-safety-checklists.html">Safety-Minded Checklists</a>.</p>
+<h2 id="apartments-hoas-and-vehicles">Apartments, HOAs, and vehicles</h2>
+<p><strong>Apartments and HOAs.</strong> Private covenants and leases can restrict antennas even though zoning rules and PRB-1 protect some amateur installations. PRB-1 generally applies to local government zoning, not to private contracts. Read your lease, ask before drilling, and consider indoor wires, balcony antennas, or a magnetic loop. Be honest about the compromise: indoor antennas work, but they are quieter on transmit and noisier on receive.</p>
+<p><strong>Vehicles.</strong> Run power directly to the battery through a properly sized fuse at the battery, not through a cigarette-lighter plug, for anything beyond a low-power handheld. Mount the antenna where it does not block airbags or distract you. Do not operate while driving if it takes your attention off the road. Check RF exposure for passengers, especially in small vehicles.</p>
+<h2 id="a-budget-ladder">A budget ladder</h2>
+<table>
+<thead><tr>
+<th>Stage</th>
+<th>Rough cost</th>
+<th>What you get</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Stage 0</td>
+<td>$0</td>
+<td>Existing handheld, stock antenna, printed card</td>
+</tr>
+<tr>
+<td>Stage 1</td>
+<td>$30–$80</td>
+<td>Better handheld antenna, adapters, a log sheet</td>
+</tr>
+<tr>
+<td>Stage 2</td>
+<td>$100–$250</td>
+<td>Power supply, mobile radio as a base, simple wire antenna</td>
+</tr>
+<tr>
+<td>Stage 3</td>
+<td>$250–$600</td>
+<td>Better coax, grounding, a second band, a proper desk setup</td>
+</tr>
+<tr>
+<td>Stage 4</td>
+<td>$600+</td>
+<td>HF radio, tuner, larger antenna, test equipment</td>
+</tr>
+</tbody></table>
+<p>Climb one stage at a time. Each stage should teach you something and solve a real problem you have actually encountered.</p>
+<h2 id="the-planning-checklist">The planning checklist</h2>
+<p>Before you buy or build, write down:</p>
+<ul>
+<li>The band and mode you want to use first.</li>
+<li>The space available and any restrictions.</li>
+<li>The antenna type, calculated starting length, and mounting plan.</li>
+<li>The feedline type, length, and connector plan.</li>
+<li>The grounding and lightning plan.</li>
+<li>The RF-exposure distance to people.</li>
+<li>The total budget, including cables and connectors.</li>
+</ul>
+<p>If you cannot fill in a line, that is the next thing to research. A written plan turns a vague wish into a weekend project you can finish safely.</p>
+    </article>
+    <aside class="notice" role="note">
+      <h2>Verify before you transmit</h2>
+      <p>This manual is independent, educational, and beginner-focused. It never replaces the official rules. Always confirm current privileges, band plans, and safety requirements with the FCC (Part 97) and ARRL before operating.</p>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>An independent, beginner-first field manual for newly licensed amateur radio operators.</p>
+      <p>Copyright (c) 2026 Asdale Dynamics, LLC. Released under the <a href="license.html">MIT License</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>

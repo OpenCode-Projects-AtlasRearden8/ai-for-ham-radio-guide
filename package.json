@@ -1,0 +1,16 @@
+{
+  "name": "ham-radio-beginner-field-manual",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A plain-English beginner field manual for newly licensed amateur radio operators: study, jargon, band plans, antennas, logging, rule verification, and safety.",
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC",
+  "scripts": {
+    "build": "node tools/build.js",
+    "test": "node tools/build.js && node --test",
+    "serve": "node tools/serve.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

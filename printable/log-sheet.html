@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Log Sheet — Ham Radio Beginner Field Manual</title>
+  <style>
+    :root {
+      --ink: #111;
+      --rule: #444;
+      --accent: #0f5c56;
+      --warm: #b4531f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f4f1ea;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 10pt;
+      line-height: 1.35;
+    }
+    .sheet {
+      width: 8.5in;
+      min-height: 11in;
+      margin: 0.35in auto;
+      padding: 0.4in 0.4in;
+      background: #fff;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.18);
+    }
+    header {
+      border-bottom: 3px solid var(--accent);
+      padding-bottom: 0.1in;
+      margin-bottom: 0.1in;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 0.2in;
+    }
+    h1 {
+      margin: 0;
+      font-size: 18pt;
+      color: var(--accent);
+    }
+    .meta {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 8.5pt;
+      text-align: right;
+      white-space: nowrap;
+    }
+    .meta span {
+      display: inline-block;
+      min-width: 1.15in;
+      border-bottom: 1px solid var(--rule);
+    }
+    .hint {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 8pt;
+      color: #444;
+      margin: 0 0 0.08in;
+      display: flex;
+      justify-content: space-between;
+      gap: 0.2in;
+    }
+    .hint strong { color: var(--warm); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+      font-size: 8pt;
+    }
+    th, td {
+      border: 1px solid var(--rule);
+      padding: 2px 3px;
+      vertical-align: top;
+      overflow: hidden;
+    }
+    th {
+      background: var(--accent);
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 7pt;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      text-align: left;
+    }
+    tbody tr { height: 0.3in; }
+    tbody tr:nth-child(even) td { background: #f8f6f1; }
+    col.c-date { width: 9%; }
+    col.c-time { width: 8%; }
+    col.c-call { width: 11%; }
+    col.c-band { width: 7%; }
+    col.c-freq { width: 10%; }
+    col.c-mode { width: 8%; }
+    col.c-rst { width: 8%; }
+    col.c-name { width: 16%; }
+    col.c-notes { width: 23%; }
+    footer {
+      margin-top: 0.1in;
+      border-top: 1px solid var(--rule);
+      padding-top: 0.06in;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 7pt;
+      color: #444;
+      display: flex;
+      justify-content: space-between;
+      gap: 0.2in;
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet {
+        width: auto;
+        min-height: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+      @page { size: letter portrait; margin: 0.4in; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <header>
+      <div>
+        <h1>Contact Log</h1>
+        <p class="meta" style="text-align:left; margin:0.03in 0 0;">Ham Radio Beginner Field Manual</p>
+      </div>
+      <div class="meta">
+        Station call: <span></span><br>
+        Page: <span></span>
+      </div>
+    </header>
+
+    <p class="hint">
+      <span><strong>Times are UTC.</strong> Eastern: UTC&minus;5 (EST) or UTC&minus;4 (EDT). Central: &minus;6 / &minus;5. Mountain: &minus;7 / &minus;6. Pacific: &minus;8 / &minus;7.</span>
+      <span>Back up digital logs monthly.</span>
+    </p>
+
+    <table>
+      <colgroup>
+        <col class="c-date"><col class="c-time"><col class="c-call"><col class="c-band">
+        <col class="c-freq"><col class="c-mode"><col class="c-rst"><col class="c-name"><col class="c-notes">
+      </colgroup>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Time UTC</th>
+          <th>Call sign</th>
+          <th>Band</th>
+          <th>Frequency</th>
+          <th>Mode</th>
+          <th>RST s/r</th>
+          <th>Name / QTH / grid</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+
+    <footer>
+      <span>Log the contacts you actually made. If a call sign is uncertain, mark it and confirm later. This sheet is a personal record, not a regulation and not an official FCC form.</span>
+      <span>Copyright (c) 2026 Asdale Dynamics, LLC</span>
+    </footer>
+  </div>
+</body>
+</html>
